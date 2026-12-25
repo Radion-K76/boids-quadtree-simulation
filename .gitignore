@@ -1,0 +1,12 @@
+# Generated build products
+/build/
+/boids
+/bench
+/run_tests
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.log
+.vscode/
